@@ -17,17 +17,26 @@ The `MessRecommender` computes a weighted hybrid score for each mess:
 - **Location score** from Haversine distance
 - **Behavior score** from normalized historical ratings
 
+ codex/create-a-prediction-system-for-meal-options-qatdkn
 ## Run demo (local)
+=======
+## Run demo
+ main
 
 ```bash
 python app.py
 ```
 
+codex/create-a-prediction-system-for-meal-options-qatdkn
 ## Run tests (local)
+=======
+## Run tests
+ main
 
 ```bash
 python -m unittest discover -s tests
 ```
+ codex/create-a-prediction-system-for-meal-options-qatdkn
 
 ## Run in Google Colab
 
@@ -64,3 +73,5 @@ Run tests in another cell:
 ```
 
 If your test file is not inside a `tests/` folder after upload, create one in Colab and move the test file there.
+=======
+ main
